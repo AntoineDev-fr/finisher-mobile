@@ -53,6 +53,7 @@ class FinisherApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       title: 'Finisher',
+      debugShowCheckedModeBanner: false,
       theme: AppTheme.theme(),
       home: const AuthGate(),
     );
